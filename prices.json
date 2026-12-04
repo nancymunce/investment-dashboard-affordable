@@ -1,55 +1,55 @@
 {
   "benchmark": {
     "label": "S&P 500",
-    "prevClose": 738.86,
-    "price": 735.56
+    "prevClose": 739.18,
+    "price": 728.08
   },
   "prices": {
     "CSCO": {
-      "price": 108.42,
-      "prevClose": 101.44
+      "price": 109.46,
+      "prevClose": 109.06
     },
     "CSX": {
-      "price": 52.29,
-      "prevClose": 52.58
+      "price": 52.36,
+      "prevClose": 52.68
     },
     "EXC": {
-      "price": 46.22,
-      "prevClose": 46.12
+      "price": 45.96,
+      "prevClose": 46.26
     },
     "KO": {
-      "price": 94.65,
-      "prevClose": 94.58
+      "price": 95.72,
+      "prevClose": 94.85
     },
     "PFE": {
-      "price": 28.26,
-      "prevClose": 28.61
+      "price": 28.86,
+      "prevClose": 28.32
     },
     "SCHB": {
-      "price": 28.39,
-      "prevClose": 28.49
+      "price": 28.13,
+      "prevClose": 28.51
     },
     "SCHF": {
-      "price": 26.53,
-      "prevClose": 26.49
+      "price": 26.4,
+      "prevClose": 26.58
     },
     "SCHZ": {
-      "price": 22.27,
-      "prevClose": 22.25
+      "price": 22.34,
+      "prevClose": 22.26
     },
     "UL": {
-      "price": 65.83,
-      "prevClose": 65.69
+      "price": 66.72,
+      "prevClose": 65.81
     },
     "USB": {
-      "price": 56.42,
-      "prevClose": 58.49
+      "price": 56.72,
+      "prevClose": 56.94
     },
     "VZ": {
-      "price": 47.61,
-      "prevClose": 47.82
+      "price": 48.45,
+      "prevClose": 47.43
     }
   },
   "source": "sample data \u2014 replaced automatically by the GitHub Action (.github/workflows/update-prices.yml)",
-  "updated": "2026-12-03T15:47:59+00:00"
+  "updated": "2026-12-04T21:27:06+00:00"
 }
